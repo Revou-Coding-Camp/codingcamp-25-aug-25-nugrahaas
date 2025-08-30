@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Company Profile</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body class="bg-gray-50 min-h-screen flex flex-col font-sans text-gray-800">
+
+  <header class="bg-white shadow p-4 flex justify-between items-center">
+    <div class="flex items-center space-x-3">
+      <img 
+        src="https://storage.googleapis.com/danacita-website-v3-prd/website_v3/images/Revou-alasan.original.png" 
+        alt="Company logo with modern design and blue color, stylized letter C" 
+        class="w-12 h-12 rounded-full border-2 border-blue-600"
+        onerror="this.style.backgroundColor='#3b82f6'; this.alt='Company logo square blue background with letter C';"
+      />
+      <h1 class="text-xl font-bold select-none">My Website</h1>
+    </div>
+
+    <nav class="space-x-4 text-sm md:text-base">
+      <a href="#" class="text-blue-700 font-semibold hover:underline">Home</a>
+      <a href="#profile" class="hover:text-blue-700">Our Profile</a>
+      <a href="#portfolio" class="hover:text-blue-700">Portfolio</a>
+      <a href="#message" class="hover:text-blue-700">Message Us</a>
+    </nav>
+  </header>
+
+  <main class="flex-grow container mx-auto p-4 space-y-8 max-w-4xl">
+
+    <!-- Welcome Section -->
+    <section aria-label="Welcome message" class="text-center space-y-2">
+      <h2 class="text-3xl font-extrabold select-text">
+        Hi RevoU, Welcome To My Website
+      </h2>
+      <p class="text-gray-600 text-sm md:text-base select-text">ini adalah website dalam prototipe</p>
+      <div class="bg-gray-200 rounded-lg text-gray-400 select-none font-mono">
+        <img class="w-full h-full" style="padding: 0;" src="https://johnstoncollection.org/image/YvaXPgb2lM4AAU4szgADESQBzQSw/Swagger-Web-Banner-1200x400-4">
+      </div>
+    </section>
+
+    <!-- Headquarters Section -->
+    <section id="profile" aria-label="Our Headquarter locations" class="space-y-6">
+      <h3 class="text-xl font-semibold border-b-2 border-gray-300 pb-1 w-fit select-text">Our Headquarter</h3>
+      <div class="grid grid-cols-3 gap-8 text-center">
+        <div>
+          <div class="circle-img">
+            <img src="https://img.antaranews.com/cache/1200x800/2020/10/07/antarafoto-demo-tolak-uu-cipta-kerja-banyumas-071020-iz-4.jpg.webp" alt="Circle icon with city skyline silhouette representing Jakarta" class="w-full h-full object-cover" onerror="this.style.backgroundColor='#cbd5e1'; this.alt='City silhouette icon for Jakarta';"/>
+          </div>
+          <p class="mt-2 font-medium select-text">Jakarta</p>
+        </div>
+        <div>
+          <div class="circle-img">
+            <img src="https://img.antaranews.com/cache/1200x800/2020/10/07/antarafoto-demo-tolak-uu-cipta-kerja-banyumas-071020-iz-4.jpg.webp" alt="Circle icon with city skyline silhouette representing Semarang" class="w-full h-full object-cover" onerror="this.style.backgroundColor='#cbd5e1'; this.alt='City silhouette icon for Semarang';"/>
+          </div>
+          <p class="mt-2 font-medium select-text">Semarang</p>
+        </div>
+        <div>
+          <div class="circle-img">
+            <img src="https://img.antaranews.com/cache/1200x800/2020/10/07/antarafoto-demo-tolak-uu-cipta-kerja-banyumas-071020-iz-4.jpg.webp" alt="Circle icon with city skyline silhouette representing Surabaya" class="w-full h-full object-cover" onerror="this.style.backgroundColor='#cbd5e1'; this.alt='City silhouette icon for Surabaya';"/>
+          </div>
+          <p class="mt-2 font-medium select-text">Surabaya</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Message Us Section -->
+    <section id="message" aria-label="Customer message form" class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+
+      <!-- Form -->
+      <form id="contactForm" novalidate class="bg-white shadow-md rounded-lg p-6 space-y-4" aria-describedby="formDesc">
+        <h3 class="text-xl font-semibold border-b-2 border-gray-300 pb-1 select-text">Message Us</h3>
+        <p id="formDesc" class="text-sm text-gray-600 select-text">Please fill in your details and message below.</p>
+
+        <div>
+          <label for="name" class="block text-gray-700 font-medium mb-1 select-text">Name</label>
+          <input type="text" id="name" name="name" maxlength="50" placeholder="Enter your name" required
+            class="w-full rounded border border-gray-300 p-2 focus:ring-2 focus:ring-blue-500" />
+          <p class="text-red-600 text-sm mt-1 hidden" id="nameError">Please enter your name.</p>
+        </div>
+
+        <div>
+          <label for="email" class="block text-gray-700 font-medium mb-1 select-text">Email</label>
+          <input type="email" id="email" name="email" maxlength="50" placeholder="Enter your email" required
+            class="w-full rounded border border-gray-300 p-2 focus:ring-2 focus:ring-blue-500" />
+          <p class="text-red-600 text-sm mt-1 hidden" id="emailError">Please enter a valid email.</p>
+        </div>
+
+        <div>
+          <label for="phone" class="block text-gray-700 font-medium mb-1 select-text">Phone</label>
+          <input type="tel" id="phone" name="phone" maxlength="15" placeholder="Enter your phone number" required
+            class="w-full rounded border border-gray-300 p-2 focus:ring-2 focus:ring-blue-500" pattern="^\\+?[0-9\s-]{7,15}$" />
+          <p class="text-red-600 text-sm mt-1 hidden" id="phoneError">Please enter a valid phone number (digits, +, - allowed).</p>
+        </div>
+
+        <div>
+          <label for="message" class="block text-gray-700 font-medium mb-1 select-text">Message</label>
+          <textarea id="message" name="message" rows="4" maxlength="300" placeholder="Write your message here" required
+            class="w-full rounded border border-gray-300 p-2 focus:ring-2 focus:ring-blue-500 resize-none"></textarea>
+          <p class="text-red-600 text-sm mt-1 hidden" id="messageError">Please enter a message.</p>
+        </div>
+
+        <button type="submit"
+          class="w-full bg-blue-600 text-white rounded py-2 font-semibold hover:bg-blue-700 focus-visible:ring-4 focus-visible:ring-blue-400">
+          Submit
+        </button>
+      </form>
+
+      <!-- Info Display Box -->
+      <div aria-live="polite" aria-atomic="true" aria-relevant="additions" class="select-text">
+        <h3 class="text-xl font-semibold border-b-2 border-gray-300 pb-1 mb-2 select-text">Form Submission Info</h3>
+        <div id="infoBox" role="region" aria-label="Information about form submissions" tabindex="0">
+          No submission yet.
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-white text-center border-t border-gray-200 p-4 text-sm text-gray-500 select-none">
+    &copy; 2025 Created by Nugraha Adi Sulistyo
+  </footer>
+
+  <script src="js/index.js"></script>
+</body>
+</html>
